@@ -1,0 +1,22 @@
+{
+  "name": "secure-connect-platform",
+  "version": "1.0.0",
+  "description": "Lab 4C - Secure Connect & Communication Platform (Node.js, Express, JWT, bcrypt, Socket.IO)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "author": "Zion Malviya",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "jsonwebtoken": "^9.0.2",
+    "socket.io": "^4.8.1"
+  },
+  "allowScripts": {
+    "bcrypt@5.1.1": true
+  }
+}
